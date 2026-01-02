@@ -1,0 +1,16 @@
+# Ignore build files
+/vs2019/
+*.vcxproj.user
+*.vcxproj.filters
+
+# Ignore output folders
+Debug/
+Release/
+
+# Ignore other IDE-specific files
+.vs/
+.idea/
+
+# Ignore executables
+*.exe
+*.out
